@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="INSERT_OR_UPDATE">
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field>description</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-07 09:54:42</sys_created_on>
+        <sys_id>3a6f5c6e0f0843109bc540d530d1b2d9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>description</sys_name>
+        <sys_package display_value="TimWick" source="x_1983671_timwick">8f29f3120f0443109bc540d530d1b290</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TimWick">8f29f3120f0443109bc540d530d1b290</sys_scope>
+        <sys_update_name>sys_ui_policy_action_3a6f5c6e0f0843109bc540d530d1b2d9</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-07 09:54:42</sys_updated_on>
+        <table>x_1983671_timwick_device_request</table>
+        <ui_policy display_value="If Quantity greater than 2, then business justification should become mandatory">950f506e0f0843109bc540d530d1b26c</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>ignore</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=3a6f5c6e0f0843109bc540d530d1b2d9"/>
+</record_update>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category">
+    <sc_cat_item_category action="INSERT_OR_UPDATE">
+        <sc_cat_item display_value="Order AI Devices">c5fa3ce20f0c43109bc540d530d1b209</sc_cat_item>
+        <sc_category display_value="Hardware">d258b953c611227a0146101fb1be7c31</sc_category>
+        <sys_class_name>sc_cat_item_category</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-07 11:57:02</sys_created_on>
+        <sys_id>b37b3c260f0c43109bc540d530d1b209</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Hardware.Order AI Devices</sys_name>
+        <sys_package display_value="TimWick" source="x_1983671_timwick">8f29f3120f0443109bc540d530d1b290</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TimWick">8f29f3120f0443109bc540d530d1b290</sys_scope>
+        <sys_update_name>sc_cat_item_category_b37b3c260f0c43109bc540d530d1b209</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-07 11:57:02</sys_updated_on>
+    </sc_cat_item_category>
+</record_update>
