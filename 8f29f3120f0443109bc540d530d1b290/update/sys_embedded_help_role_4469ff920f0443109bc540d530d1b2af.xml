@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_1983671_timwick.dispatch_management" name="x_1983671_timwick.dispatch_management">0069ff920f0443109bc540d530d1b294</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-07 07:08:10</sys_created_on>
+        <sys_id>4469ff920f0443109bc540d530d1b2af</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>0069ff920f0443109bc540d530d1b294</sys_name>
+        <sys_package display_value="TimWick" source="x_1983671_timwick">8f29f3120f0443109bc540d530d1b290</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TimWick">8f29f3120f0443109bc540d530d1b290</sys_scope>
+        <sys_update_name>sys_embedded_help_role_4469ff920f0443109bc540d530d1b2af</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-07 07:08:10</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
