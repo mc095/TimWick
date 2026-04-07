@@ -66,21 +66,21 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-04-07 11:57:01</sys_created_on>
         <sys_id>c5fa3ce20f0c43109bc540d530d1b209</sys_id>
-        <sys_mod_count>7</sys_mod_count>
+        <sys_mod_count>10</sys_mod_count>
         <sys_name>Order AI Devices</sys_name>
         <sys_package display_value="TimWick" source="x_1983671_timwick">8f29f3120f0443109bc540d530d1b290</sys_package>
         <sys_policy/>
         <sys_scope display_value="TimWick">8f29f3120f0443109bc540d530d1b290</sys_scope>
         <sys_update_name>sc_cat_item_c5fa3ce20f0c43109bc540d530d1b209</sys_update_name>
         <sys_updated_by>system</sys_updated_by>
-        <sys_updated_on>2026-04-07 12:20:23</sys_updated_on>
+        <sys_updated_on>2026-04-07 12:46:18</sys_updated_on>
         <taxonomy_topic/>
         <template/>
         <template_manager_roles/>
         <type>item</type>
         <use_sc_layout>true</use_sc_layout>
         <vendor/>
-        <version>6</version>
+        <version>9</version>
         <visible_bundle>true</visible_bundle>
         <visible_guide>true</visible_guide>
         <visible_standalone>true</visible_standalone>
