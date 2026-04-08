@@ -8,7 +8,7 @@
         <applies_target_record>false</applies_target_record>
         <applies_to>item</applies_to>
         <cat_item display_value="Order AI Devices">c5fa3ce20f0c43109bc540d530d1b209</cat_item>
-        <cat_variable/>
+        <cat_variable>IO:44ce706a0f0c43109bc540d530d1b27c</cat_variable>
         <condition/>
         <description/>
         <field/>
@@ -19,23 +19,27 @@
         <order/>
         <published_ref/>
         <script><![CDATA[function onChange(control, oldValue, newValue, isLoading) {
-    if (isLoading || newValue == '') {
+    // If the value is cleared, we still want to run logic to un-set mandatory
+    if (newValue == '') {
+        g_form.setMandatory('business_justification', false);
         return;
     }
 
-    var quantity = g_form.getValue('choose_quantity');
+    // Convert string input to an actual number
+    var quantity = parseInt(newValue, 10);
+
     if (isNaN(quantity)) {
-        alert("You can only use numbers in this field")
+        alert("You can only use numbers in this field");
+        g_form.setValue('choose_quantity', ''); 
+		// Clear the invalid input
     } else {
+        // Toggle mandatory based on value
         if (quantity > 3) {
-            g_form.setMandatory('bussiness_justification', true);
+            g_form.setMandatory('business_justification', true);
         } else {
-            g_form.setMandatory('bussiness_justification', false);
+            g_form.setMandatory('business_justification', false);
         }
     }
-
-    //Type appropriate comment here, and begin script below
-
 }]]></script>
         <sys_class_name>catalog_script_client</sys_class_name>
         <sys_created_by>admin</sys_created_by>
@@ -43,7 +47,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>f5ef7c6e0f0c43109bc540d530d1b23b</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>5</sys_mod_count>
         <sys_name>Quantity Field Validation</sys_name>
         <sys_overrides/>
         <sys_package display_value="TimWick" source="x_1983671_timwick">8f29f3120f0443109bc540d530d1b290</sys_package>
@@ -51,7 +55,7 @@
         <sys_scope display_value="TimWick">8f29f3120f0443109bc540d530d1b290</sys_scope>
         <sys_update_name>catalog_script_client_f5ef7c6e0f0c43109bc540d530d1b23b</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-04-07 12:20:23</sys_updated_on>
+        <sys_updated_on>2026-04-07 12:46:18</sys_updated_on>
         <table/>
         <type>onChange</type>
         <ui_type>0</ui_type>
